@@ -42,4 +42,4 @@ $('.check-all').click(function() {
 });
 ```
 
-The rest should be explained in docblocks. I'll update readme when I get time. Ask any questions you may have.
+The rest should be explained in docblocks. I'll update readme when I get time. Ask any questions you may have (open an issue).
