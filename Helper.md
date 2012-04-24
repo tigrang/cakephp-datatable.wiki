@@ -43,3 +43,9 @@ $('.check-all').click(function() {
 ```
 
 The rest should be explained in docblocks. I'll update readme when I get time. Ask any questions you may have (open an issue).
+
+TODO: 
+ * Use HtmlHelper (or at least $_tags) to build checkbox
+ * Parse column data in constructor, parse labels on render()
+ * Fix missing docblocks
+ * Update README
