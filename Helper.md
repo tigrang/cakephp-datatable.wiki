@@ -2,6 +2,7 @@ Helper can be found in `helper` branch which is branched from `master`, you can 
 
 You can set the label in the controller or view like so:
 ```php
+// View
 $this->DataTable->setLabel(0, 'Hello'); // Sets first column to Hello
 $this->DataTable->setLabel(0, '__CHECKBOX__'); // Sets first column to checkbox with class 'check-all' 
 // which can be used if your id column is checkboxes, see jquery code below
@@ -9,9 +10,6 @@ $this->DataTable->setLabel(0, array('Hello', array('class' => 'class_for_first_t
 
 // Controller
 public $components = array(
-		'Search.Prg',
-		'Paginator',
-		'ClientsAdminPanel.FormActions',
 		'DataTable.DataTable' => array(
 			'trigger' => 'dtTrigger',
 			'columns' => array(
