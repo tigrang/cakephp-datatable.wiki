@@ -1,12 +1,10 @@
-Helper can be found in `helper` branch which is branched from `master`, you can merge it and `component` branch in another branch if you want to use the helper with the `component` branch.
-
 You can set the label in the controller or view like so:
 ```php
 // View
-$this->DataTable->setLabel(0, 'Hello'); // Sets first column to Hello
-$this->DataTable->setLabel(0, '__CHECKBOX__'); // Sets first column to checkbox with class 'check-all' 
+$this->DataTable->setLabel('Model', 0, 'Hello'); // Sets first column to Hello
+$this->DataTable->setLabel('Model', 0, '__CHECKBOX__'); // Sets first column to checkbox with class 'check-all' 
 // which can be used if your id column is checkboxes, see jquery code below
-$this->DataTable->setLabel(0, array('Hello', array('class' => 'class_for_first_th'))) ; // Sets first column to Hello and tr class
+$this->DataTable->setLabel('Model', 0, array('Hello', array('class' => 'class_for_first_th'))) ; // Sets first column to Hello and tr class
 
 // Controller
 public $components = array(
