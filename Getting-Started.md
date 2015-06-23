@@ -46,7 +46,7 @@ public function index() {
 Create `app/View/{{Model}}/datatable/{{config_name}}.ctp`
 This view file will use `DataTableResponseView` which provides `$this->dtResponse` property that will be returned to the javascript lib. Build the `aaData` property with the results that are stored in `$dtResults` view var.
 
-If `autoData` and `autoRender` are being used, this file is **not** required. See [[Componenet Configuration]] for more information on autoData and autoRender.
+If `autoData` and `autoRender` are being used, this file is **not** required. See [[Component Configuration]] for more information on autoData and autoRender.
 
 ```php
 <?php
